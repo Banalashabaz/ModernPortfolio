@@ -27,9 +27,9 @@ const Projects = () => {
       id: 1,
       title: 'Furni store',
       description:
-        'FurniStore is your one-stop destination for stylish, high-quality furniture that transforms your home into a reflection of your lifestyle. From modern sofas and elegant dining sets to space-saving storage solutions, FurniStore offers a curated selection of pieces designed to fit every taste and budget.',
+        'FurniStore is your one-stop destination for stylish, high-quality furniture that transforms your home into a reflection of your daily lifestyle .',
       image:
-        'https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=400',
+        'Images/furniture.png',
       technologies: ['React.js','html','js','css'],
       githubUrl: 'https://github.com/banalashabaz/FurniStore',
       liveUrl: 'https://demo.com',
@@ -39,9 +39,9 @@ const Projects = () => {
       id: 2,
       title: 'MR DOCTOR',
       description:
-        'Mr. Doctor is a smart, easy-to-use medical appointment booking app that connects you with certified doctors, clinics, and hospitals in just seconds. Whether it’s a general consultation or a specialist visit, Mr. Doctor helps you find, book, and manage appointments — all from the comfort of your home.',
+        'Mr. Doctor is a smart, easy-to-use medical appointment booking app that connects you with certified doctors, clinics, and hospitals in just seconds..',
       image:
-        'https://images.pexels.com/photos/3184298/pexels-photo-3184298.jpeg?auto=compress&cs=tinysrgb&w=400',
+        'Images/Hospital.webp',
       technologies: ['React.js', 'Node.js', 'Express.js', 'MySQL'],
       githubUrl: 'https://github.com',
       liveUrl: 'https://demo.com',
@@ -53,7 +53,7 @@ const Projects = () => {
       description:
         'Stream Vault is your personal gateway to a vast universe of movies, TV shows, and exclusive content — all in one beautifully designed app.',
       image:
-        'https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=400',
+        'Images/movies.webp',
       technologies: ['React js ','Html','Js', 'CSS3'],
       githubUrl: 'https://github.com',
       liveUrl: 'https://demo.com',
@@ -65,7 +65,7 @@ const Projects = () => {
       description:
         'OmniFoods is your ultimate food delivery companion — bringing your favorite meals, local restaurants, and everyday essentials right to your doorstep. From quick bites to gourmet dishes, OmniFoods connects you to a wide variety of cuisines with just a few taps.',
       image:
-        'https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=400',
+        'Images/food.webp',
       technologies: ['Node.js', 'Express.js', 'MySQL', 'JWT'],
       githubUrl: 'https://github.com',
       liveUrl: 'https://demo.com',
@@ -77,7 +77,7 @@ const Projects = () => {
       description:
         'TravelSite is your all-in-one travel companion, designed to make exploring the world easier, smarter, and more exciting. Whether you are planning your next vacation, a weekend getaway, or a business trip',
       image:
-        'https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=400',
+        'Images/travel.webp',
       technologies: ['Html','css'],
       githubUrl: 'https://github.com',
       liveUrl: 'https://demo.com',
@@ -249,7 +249,7 @@ const Projects = () => {
                         transition:
                           'all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94)',
                         cursor: 'pointer',
-                        width:"400px"
+                        width:"330px "
                       }}
                     >
                       <motion.div

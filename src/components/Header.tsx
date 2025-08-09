@@ -67,7 +67,7 @@ const Header = () => {
   ];
 
   const drawer = (
-    <Box onClick={handleDrawerToggle} sx={{ textAlign: 'center' }}>
+    <Box onClick={handleDrawerToggle} sx={{ textAlign: 'center'}}>
       <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', p: 2 }}>
         <Typography variant="h6" sx={{ color: 'primary.main', fontWeight: 'bold' }}>
           Portfolio
@@ -83,9 +83,11 @@ const Header = () => {
               component={Link}
               to={item.path}
               fullWidth
+              
               sx={{
                 color: location.pathname === item.path ? 'primary.main' : 'text.primary',
                 fontWeight: location.pathname === item.path ? 'bold' : 'normal',
+               
               }}
             >
               <ListItemText primary={item.label} />
@@ -135,7 +137,7 @@ const Header = () => {
             </motion.div>
             {isMobile ? (
               <IconButton
-                sx={{ color: isScrolled ? 'primary.main' : 'white' }}
+                sx={{ color: isScrolled ? 'primary.main' : 'white' ,paddingLeft:"130px"}}
                 aria-label="open drawer"
                 edge="start"
                 onClick={handleDrawerToggle}

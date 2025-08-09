@@ -41,8 +41,8 @@ const Experience = () => {
 
 
     {
-      title: 'Computer Science Degree',
-      company: 'Anantha Lakshmi Institute of technology and Sciences',
+      title: 'Anantha Lakshmi Institute of technology and Sciences',
+      company: '',
       period: '2021 - 2024',
       type: 'education',
       description: 'Bachelor of Technology in civil engineering, Graduated with honors.',
