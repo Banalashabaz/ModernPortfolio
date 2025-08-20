@@ -115,7 +115,7 @@ const Header = () => {
               borderBottom: isScrolled ? '1px solid rgba(0,0,0,0.1)' : 'none'
             }}
           >
-          <Toolbar>
+          <Toolbar  sx={{display:'flex',justifyContent:"space-between"}}>
             <motion.div
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
@@ -192,7 +192,7 @@ const Header = () => {
         open={mobileOpen}
         onClose={handleDrawerToggle}
         ModalProps={{
-          keepMounted: true, // Better open performance on mobile.
+          keepMounted: true, 
         }}
         sx={{
           display: { xs: 'block', md: 'none' },

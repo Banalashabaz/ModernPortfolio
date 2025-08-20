@@ -73,6 +73,7 @@ const Hero = () => {
         alignItems: 'center',
         position: 'relative',
         overflow: 'hidden',
+        paddingY:5
       }}
     >
       {/* Animated background elements */}

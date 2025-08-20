@@ -63,10 +63,10 @@ const Projects = () => {
       id: 4,
       title: 'Omni Foods',
       description:
-        'OmniFoods is your ultimate food delivery companion — bringing your favorite meals, local restaurants, and everyday essentials right to your doorstep. From quick bites to gourmet dishes, OmniFoods connects you to a wide variety of cuisines with just a few taps.',
+        'OmniFoods is your ultimate food delivery companion — bringing your favorite meals, local restaurants, and everyday essentials right to your doorstep. From quick bites to gourmet dishes . ',
       image:
         'Images/food.webp',
-      technologies: ['Node.js', 'Express.js', 'MySQL', 'JWT'],
+      technologies: ['Html','css','js'],
       githubUrl: 'https://github.com',
       liveUrl: 'https://demo.com',
       category: 'frontend',
